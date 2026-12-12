@@ -1,0 +1,5 @@
+// Compilazione (dalla cartella del progetto): gradle assembleDebug
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositories { google(); mavenCentral() } }
+rootProject.name = "NoDND"
+include ':app'

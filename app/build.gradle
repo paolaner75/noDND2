@@ -1,0 +1,19 @@
+// Compilazione: gradle assembleDebug  ->  app/build/outputs/apk/debug/app-debug.apk
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'it.nodnd'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'it.nodnd'
+        minSdk 26
+        targetSdk 34   // NON alzare: da 35 l'app non puo' piu' spegnere il Non disturbare
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint { checkReleaseBuilds false; disable 'ExpiredTargetSdkVersion' }
+}

@@ -1,0 +1,15 @@
+NoDND - come ottenere l'APK
+
+A) GitHub (senza installare nulla sul PC)
+ 1. Crea un repository e carica il contenuto di questa cartella.
+ 2. La cartella nascosta .github a volte non viene caricata: in quel caso
+    "Add file > Create new file", nome .github/workflows/build.yml, incolla il testo.
+ 3. Actions > APK > apri l'esecuzione > scarica "NoDND-apk" (uno zip con l'APK).
+
+B) Android Studio
+ Open > cartella NoDND > Build > Build APK(s).
+
+Sul telefono
+ 1. Copia e apri l'APK (consenti "installa app sconosciute").
+ 2. Apri No DND ed esegui i punti 1, 2, 3.
+ 3. Prova: attiva a mano il Non disturbare, deve spegnersi subito.
